@@ -1,8 +1,8 @@
 # Weavetab Plugin for Antigravity
 
-Local-first browser and desktop automation for AI agents, bundling **Weavetab MCP** (`@weavetab/mcp`), the full **Weavetab Skills** (`@weavetab/skills` v2.6.4) playbook suite, and operational guardrails into one Antigravity plugin.
+Local-first browser and desktop automation for AI agents, bundling **Weavetab MCP** (`@weavetab/mcp`), the full **Weavetab Skills** (`@weavetab/skills` v2.6.5) playbook suite, and operational guardrails into one Antigravity plugin.
 
-Versioned in lockstep with `@weavetab/mcp`, `@weavetab/sdk`, and `@weavetab/skills` (`v2.6.4`).
+Versioned in lockstep with `@weavetab/mcp`, `@weavetab/sdk`, and `@weavetab/skills` (`v2.6.5`).
 
 ## What's Included
 
@@ -67,4 +67,4 @@ All runtime & CLI commands track `@latest` automatically:
 
 ## License
 
-MIT. See [LICENSE](LICENSE). The `@weavetab/mcp` server launched via `mcp_config.json` is licensed separately under `AGPL-3.0-only`.
+MIT. See [LICENSE](LICENSE). The `@weavetab/mcp` server launched via `mcp_config.json` is licensed under `Apache-2.0`.
